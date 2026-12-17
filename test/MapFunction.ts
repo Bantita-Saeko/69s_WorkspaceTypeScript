@@ -73,3 +73,23 @@ const sampleForBuildLabels: BuildItem[] = [
 ];
 
 console.log(formatBuildLabels(sampleForBuildLabels));
+
+// Test 04
+
+console.log("Test 04: Map with Interface")
+
+interface LineItem {
+    unitPrice: number,
+    quantity: number
+};
+
+const calculateItemTotals = (items: LineItem[]): number[] =>
+    items.map((item: LineItem): number => item.quantity * item.unitPrice);
+
+const sampleCalculate: LineItem[] = [
+    { unitPrice: 20, quantity: 1 },
+    { unitPrice: 30, quantity: 2 },
+    { unitPrice: 40, quantity: 3 }
+];
+
+console.log(calculateItemTotals(sampleCalculate));
