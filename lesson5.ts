@@ -6,6 +6,10 @@ for(const Colors of lightColor) {
     console.log(Colors);
 }
 
+lightColor.forEach (x => {
+    console.log("forEach : ", x)
+})
+
 // Example
 
 const Cortises:string[] = ["Seonghyeon","Juhoon","Keonho","James","Martin"];
@@ -71,9 +75,24 @@ let product: Product[] = [
     {name: "book", price: 89}
 ];
 
-// use for..of
+// use for..of (for easy)
 
 for (let x of product) {
     console.log(x.name, "ราคา : ", x.price);
     console.log(`ชื่อสินค้า: ${x.name} | ราคา: ${x.price} บาท`);
 }
+
+
+//// use for..of (for number)
+let count: number[] = [1,2,3,4,5];
+
+count.forEach(x => {
+    console.log(x)
+});
+
+//// use for..of (for string)
+let title: string[] = ['A', 'B', 'C', 'D'];
+
+title.forEach (x => {
+    console.log(x)
+});
